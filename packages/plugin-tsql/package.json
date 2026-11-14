@@ -44,7 +44,8 @@
     "node-api-dotnet": "0.9.36"
   },
   "devDependencies": {
-    "@prettier-sql/core": "workspace:*"
+    "@prettier-sql/core": "workspace:*",
+    "prettier": "^3.10.1"
   },
   "scripts": {
     "build:dotnet": "dotnet restore --no-dependencies src/dotnet/SqlScriptDom/SqlScriptDom.csproj && dotnet msbuild src/dotnet/SqlScriptDom/SqlScriptDom.csproj /t:Publish /p:Configuration=Release /p:BuildProjectReferences=false \"/p:PublishDir=../../../bin/dotnet/\"",

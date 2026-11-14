@@ -42,7 +42,8 @@
     "node-api-dotnet": "0.9.36"
   },
   "devDependencies": {
-    "@prettier-sql/core": "workspace:*"
+    "@prettier-sql/core": "workspace:*",
+    "prettier": "^3.10.1"
   },
   "scripts": {
     "build:dotnet": "dotnet restore --no-dependencies src/dotnet/PgScriptDom/PgScriptDom.csproj && dotnet msbuild src/dotnet/PgScriptDom/PgScriptDom.csproj /t:Publish /p:Configuration=Release /p:BuildProjectReferences=false \"/p:PublishDir=../../../bin/dotnet/\" && node scripts/copy-native.mjs",

@@ -74,36 +74,36 @@ importers:
         version: link:../../../packages/plugin-tsql
 
   packages/core:
-    dependencies:
+    devDependencies:
       prettier:
-        specifier: '>=3.0.0'
-        version: 3.8.3
+        specifier: ^3.10.1
+        version: 3.10.1
 
   packages/plugin-pgsql:
     dependencies:
       node-api-dotnet:
         specifier: 0.9.36
         version: 0.9.36
-      prettier:
-        specifier: '>=3.0.0'
-        version: 3.8.3
     devDependencies:
       '@prettier-sql/core':
         specifier: workspace:*
         version: link:../core
+      prettier:
+        specifier: ^3.10.1
+        version: 3.10.1
 
   packages/plugin-tsql:
     dependencies:
       node-api-dotnet:
         specifier: 0.9.36
         version: 0.9.36
-      prettier:
-        specifier: '>=3.0.0'
-        version: 3.8.3
     devDependencies:
       '@prettier-sql/core':
         specifier: workspace:*
         version: link:../core
+      prettier:
+        specifier: ^3.10.1
+        version: 3.10.1
 
 packages:
 
@@ -1083,11 +1083,6 @@ packages:
 
   prettier@3.10.1:
     resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
-    engines: {node: '>=14'}
-    hasBin: true
-
-  prettier@3.8.3:
-    resolution: {integrity: sha512-7igPTM53cGHMW8xWuVTydi2KO233VFiTNyF5hLJqpilHfmn8C8gPf+PS7dUT64YcXFbiMGZxS9pCSxL/Dxm/Jw==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -2235,8 +2230,6 @@ snapshots:
   powershell-utils@0.2.1: {}
 
   prettier@3.10.1: {}
-
-  prettier@3.8.3: {}
 
   proper-lockfile@4.1.2:
     dependencies:
