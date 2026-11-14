@@ -13,6 +13,32 @@ set hadr availability group = MyAg;
 "
 `;
 
+exports[`fixtures > admin/alter-database-automatic-tuning.sql 1`] = `
+"-- AUTOMATIC_TUNING options keep their names and values
+alter database d
+set automatic_tuning (force_last_good_plan = on);
+
+alter database d
+set automatic_tuning (create_index = on, drop_index = off);
+
+alter database d
+set automatic_tuning (advanced_index_recommendations = on);
+
+alter database d
+set automatic_tuning (advanced_index_recommendations = default);
+
+-- DROP_UNUSED_INDEX nests inside DROP_INDEX
+alter database d
+set automatic_tuning (drop_index = on (drop_unused_index = on));
+
+alter database d
+set automatic_tuning (drop_index = default (drop_unused_index = off));
+
+alter database d
+set automatic_tuning = auto;
+"
+`;
+
 exports[`fixtures > admin/alter-database-modify.sql 1`] = `
 "-- Azure SQL: change the edition and service objective
 alter database Sales
@@ -3076,6 +3102,16 @@ drop index if exists ix on dbo.t with (maxdop = 2, online = off, move to fg2);
 drop index t.ix1, dbo.t.ix2;
 
 drop index ix1 on t1, ix2 on t2;
+"
+`;
+
+exports[`fixtures > index/json-optimize-for-value-search-only.sql 1`] = `
+"-- OPTIMIZE_FOR_VALUE_SEARCH_ONLY is a JSON index option and keeps its name and value
+create json index ix on dbo.t (c) with (optimize_for_value_search_only = on);
+
+create json index ix on dbo.t (c) with (optimize_for_value_search_only = off, online = on);
+
+create json index ix on dbo.t (c) for ('$.a', '$.b') with (optimize_for_value_search_only = on, drop_existing = on);
 "
 `;
 
