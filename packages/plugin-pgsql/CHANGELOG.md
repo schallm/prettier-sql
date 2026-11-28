@@ -1,5 +1,11 @@
 # prettier-plugin-postgresql
 
+## 0.4.3
+
+### Patch Changes
+
+- 7bd04ec: Update `node-api-dotnet` to 0.9.44.
+
 ## 0.4.2
 
 ### Patch Changes

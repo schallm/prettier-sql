@@ -1,5 +1,12 @@
 # prettier-plugin-tsql
 
+## 0.10.3
+
+### Patch Changes
+
+- 7bd04ec: Update `node-api-dotnet` to 0.9.44.
+- 68e796e: Update the T-SQL parser (`Microsoft.SqlServer.TransactSql.ScriptDom`) to 180.154.0.
+
 ## 0.10.2
 
 ### Patch Changes
